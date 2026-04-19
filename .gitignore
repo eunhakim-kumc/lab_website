@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# R / data scratch
+.Rhistory
+**/.Rhistory
+
+# Qsync / sync temp files
+.~*
+~$*
+*.tmp
+
+# Node (in case you add a bundler later)
+node_modules/

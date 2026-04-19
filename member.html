@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Member · Kim Lab</title>
+<meta name="description" content="Kim Lab member profile." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:ital,wght@0,400;1,400;1,600&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Neuroimmunology Lab · Korea University College of Medicine">
+      <img class="brand-logo" src="assets/img/logo.png" alt="Neuroimmunology Lab · Korea University College of Medicine" />
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="team.html" class="active">Team</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="section" style="padding-top:3rem;">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="team.html">← Team</a>
+    </nav>
+    <div id="memberRoot">
+      <!-- rendered from members.js -->
+      <p class="muted">Loading…</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Kim Lab · Department of Neuroscience, Korea University College of Medicine</div>
+    <div><a href="contact.html">Contact</a> · <a href="mailto:Eunha_Kim@korea.ac.kr">Eunha_Kim@korea.ac.kr</a></div>
+  </div>
+</footer>
+
+<script src="assets/data/members.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
